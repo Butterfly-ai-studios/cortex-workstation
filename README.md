@@ -67,6 +67,8 @@ You need: Windows 10/11, Python 3.10+, Node 18+.
 4. Open `http://localhost:20128` (the OmniRoute dashboard) and add a free OpenRouter key. In OpenRouter, create the key with **"Import only free models"** enabled, so paid models can never be used by accident.
 5. Talk to the Manager in the Chat view. You're running.
 
+> **If Windows blocks the installer:** files downloaded from the internet carry a security mark, and Smart App Control or SmartScreen may refuse to run `INSTALL.bat`. That's the download mark, not a problem with the files. Right-click the downloaded ZIP → **Properties** → tick **Unblock** → **Apply**, then extract and install. Already extracted? Open PowerShell in the extracted folder, run `Get-ChildItem -Recurse | Unblock-File`, then try again. If Smart App Control still refuses, run the same steps manually from an admin PowerShell — see `windows/README-WINDOWS.md`.
+
 Optional add-ons:
 
 - **Voice:** run `windows\install-voice.ps1`, then enable the voice loop in the dashboard's Voice view.
