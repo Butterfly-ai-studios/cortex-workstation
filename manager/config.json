@@ -1,0 +1,52 @@
+{
+  "_auth_token_note": "Generate with: python3 -c \"import secrets; print(secrets.token_hex(32))\". The server REFUSES to start while the placeholder is present. Rotate periodically and after any suspected leak.",
+  "_comment": "Manager agent configuration. Lives next to the .py files. NEVER commit real tokens or API keys.",
+  "_servers_to_watch_example": {
+    "check": "https",
+    "host": "203.0.113.10",
+    "name": "client-site-1",
+    "notes": "Read-only health checks only. Alert Boss on non-200.",
+    "url": "https://client-site-1.example.com/health"
+  },
+  "_workdir_note": "workdir = where ALL data lives: projects, videos, jobs, logs, support media, calendar state. Relative paths resolve against this config file's directory (C:). Set an absolute path like 'D:/AgentData' to keep data on another drive - the app itself always stays on C:.",
+  "api": {
+    "_bind_note": "Bind to 127.0.0.1 (localhost only) or your Tailscale IP. NEVER bind 0.0.0.0 on an untrusted network.",
+    "bind_host": "127.0.0.1",
+    "port": 24700
+  },
+  "auth_token": "CHANGE_ME_GENERATE_WITH_secrets.token_hex",
+  "briefing": {
+    "greeting": "Good morning, Boss.",
+    "include_pending_approvals": true,
+    "recent_jobs": 5
+  },
+  "llm": {
+    "_api_key_note": "Leave empty and set the OMNIROUTE_API_KEY environment variable instead (preferred). Fill this in only as a last resort, and never commit the file afterwards.",
+    "api_key": "",
+    "base_url": "http://localhost:20128/v1",
+    "model": "auto",
+    "timeout_seconds": 90
+  },
+  "manager_name": "Manager",
+  "identity": {
+    "assistant_name": "Cortex",
+    "wake_word": "hey cortex",
+    "owner_name": "Boss",
+    "_note": "Make it yours: rename the assistant, the wake word, and how it addresses you."
+  },
+  "music_dirs": [],
+  "servers_to_watch": [],
+  "user_name": "Boss",
+  "workdir": "./work",
+  "connectors": {
+    "whatsapp": {
+      "_note": "Official WhatsApp Business Cloud API. phone_number_id from the Meta app dashboard. The API token lives in the vault (agentworkstation:whatsapp:token), never here.",
+      "phone_number_id": "",
+      "enabled": false
+    }
+  },
+  "support": {
+    "relay_secret": "CHANGE_ME_GENERATE_WITH_secrets.token_hex",
+    "_note": "Shared secret with the webhook relay (X-Relay-Secret). Must match RELAY_SECRET on the relay, or set the Manager-side RELAY_SECRET env var."
+  }
+}

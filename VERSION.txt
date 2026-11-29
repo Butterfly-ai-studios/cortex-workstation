@@ -1,0 +1,21 @@
+AgentWorkstation Manager v1.0
+Build date: 2026-10-19
+Created by: Masud Hossen
+
+Layers (all built, verified, security-hardened):
+  - Core: stdlib-only Python server, localhost API :24700, token auth
+  - Windows: one-click installer, logon tasks, toast+voice greeting
+  - Dashboard: single-file animated AI dashboard (offline)
+  - Automation: scheduler + human task board + people roster
+  - Project Ops: per-project folders+memory, GitHub, CodeCanyon release
+    engineer (two-zip/HMAC), client server profiles, DPAPI vault,
+    music, Connectors admin (GitHub/Email/Calendar OAuth)
+  - Software Builder: stage-gated builder, publish preparation only
+  - Customer Support: WhatsApp Business API, draft-first inbox,
+    update-issue playbook, webhook relay
+  - Video: MoneyPrinterTurbo integration ($0 pipeline), opt-in installer
+  - Skills: 8 original SKILL.md + 3-tier progressive disclosure
+  - Security: adversarial review passed (8 findings fixed)
+
+Free-token engine: OmniRoute (local gateway :20128) pooling verified
+free tiers — OpenRouter :free, Groq, Gemini, NVIDIA, and more.
