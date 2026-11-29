@@ -4,6 +4,10 @@ Cortex is a local AI agent workstation for Windows: a personal AI manager that l
 
 ![Cortex](docs/cortex-face.jpg)
 
+**The command deck** — the real dashboard, running locally: briefing, specialists, jobs and approvals at a glance.
+
+![Cortex dashboard](docs/dashboard.png)
+
 ## Why this exists
 
 Cloud AI assistants charge you every month, keep your data on someone else's servers, and — the dangerous part — act on your accounts without asking first. Cortex takes the opposite position on all three:
